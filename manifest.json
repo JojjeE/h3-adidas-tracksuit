@@ -140,7 +140,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-ruderuby\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-ruderuby\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -159,7 +159,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-bangkok\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-bangkok\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -178,7 +178,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sapienza\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sapienza\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -197,7 +197,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-miami\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-miami\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -218,7 +218,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sanfortuna\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sanfortuna\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -239,7 +239,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersuave\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersuave\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -260,7 +260,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersightseeing\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersightseeing\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -281,7 +281,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-casualundercover\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-casualundercover\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -302,7 +302,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-midnightblack\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-midnightblack\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -321,7 +321,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-marrakesh\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-marrakesh\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -342,7 +342,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-tropicalsuit\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-tropicalsuit\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -363,7 +363,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-smartcasual\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-smartcasual\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -382,7 +382,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-raver\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-raver\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -403,7 +403,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-luckyducky\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-luckyducky\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -448,7 +448,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-ruderuby\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-ruderuby\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -467,7 +467,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-bangkok\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-bangkok\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -486,7 +486,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sapienza\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sapienza\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -505,7 +505,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-miami\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-miami\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -524,7 +524,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sanfortuna\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sanfortuna\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -543,7 +543,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersuave\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersuave\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -564,7 +564,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersightseeing\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersightseeing\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -585,7 +585,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-casualundercover\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-casualundercover\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -606,7 +606,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-midnightblack\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-midnightblack\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -625,7 +625,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-marrakesh\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-marrakesh\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -644,7 +644,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-tropicalsuit\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-tropicalsuit\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -663,7 +663,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-smartcasual\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-smartcasual\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -682,7 +682,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-raver\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-raver\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -701,7 +701,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-luckyducky\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-luckyducky\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -748,7 +748,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-ruderuby\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-ruderuby\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -769,7 +769,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-bangkok\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-bangkok\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -790,7 +790,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sapienza\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sapienza\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -809,7 +809,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-miami\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-miami\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -830,7 +830,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sanfortuna\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sanfortuna\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -851,7 +851,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersuave\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersuave\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -872,7 +872,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersightseeing\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersightseeing\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -893,7 +893,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-casualundercover\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-casualundercover\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -914,7 +914,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-midnightblack\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-midnightblack\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -935,7 +935,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-marrakesh\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-marrakesh\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -956,7 +956,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-tropicalsuit\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-tropicalsuit\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -977,7 +977,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-smartcasual\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-smartcasual\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -996,7 +996,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-raver\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-raver\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1017,7 +1017,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-luckyducky\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-luckyducky\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1064,7 +1064,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-ruderuby\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-ruderuby\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1085,7 +1085,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-bangkok\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-bangkok\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1106,7 +1106,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sapienza\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sapienza\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1125,7 +1125,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-miami\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-miami\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1146,7 +1146,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sanfortuna\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sanfortuna\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1167,7 +1167,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersuave\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersuave\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1188,7 +1188,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersightseeing\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersightseeing\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1209,7 +1209,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-casualundercover\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-casualundercover\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1230,7 +1230,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-midnightblack\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-midnightblack\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1251,7 +1251,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-marrakesh\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-marrakesh\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1272,7 +1272,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-tropicalsuit\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-tropicalsuit\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1293,7 +1293,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-smartcasual\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-smartcasual\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1312,7 +1312,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-raver\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-raver\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1333,7 +1333,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-luckyducky\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-luckyducky\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1378,7 +1378,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-ruderuby\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-ruderuby\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1397,7 +1397,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-bangkok\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-bangkok\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1416,7 +1416,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sapienza\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sapienza\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1435,7 +1435,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-miami\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-miami\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1456,7 +1456,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sanfortuna\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sanfortuna\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1477,7 +1477,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersuave\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersuave\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1498,7 +1498,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersightseeing\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersightseeing\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1519,7 +1519,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-casualundercover\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-casualundercover\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1540,7 +1540,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-midnightblack\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-midnightblack\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1559,7 +1559,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-marrakesh\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-marrakesh\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1580,7 +1580,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-tropicalsuit\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-tropicalsuit\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1601,7 +1601,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-smartcasual\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-smartcasual\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1620,7 +1620,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-raver\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-raver\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1641,7 +1641,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-luckyducky\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-luckyducky\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1686,7 +1686,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-ruderuby\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-ruderuby\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1705,7 +1705,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-bangkok\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-bangkok\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1724,7 +1724,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sapienza\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sapienza\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1743,7 +1743,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-miami\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-miami\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1762,7 +1762,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sanfortuna\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sanfortuna\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1781,7 +1781,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersuave\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersuave\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1802,7 +1802,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersightseeing\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersightseeing\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1823,7 +1823,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-casualundercover\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-casualundercover\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1842,7 +1842,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-midnightblack\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-midnightblack\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1861,7 +1861,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-marrakesh\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-marrakesh\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1880,7 +1880,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-tropicalsuit\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-tropicalsuit\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1899,7 +1899,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-smartcasual\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-smartcasual\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1918,7 +1918,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-raver\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-raver\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1937,7 +1937,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-luckyducky\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-luckyducky\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -1982,7 +1982,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-ruderuby\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-ruderuby\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2001,7 +2001,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-bangkok\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-bangkok\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2020,7 +2020,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sapienza\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sapienza\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2039,7 +2039,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-miami\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-miami\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2058,7 +2058,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-sanfortuna\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-sanfortuna\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2077,7 +2077,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersuave\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersuave\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2098,7 +2098,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-summersightseeing\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-summersightseeing\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2119,7 +2119,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-casualundercover\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-casualundercover\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2140,7 +2140,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-midnightblack\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-midnightblack\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2159,7 +2159,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-marrakesh\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-marrakesh\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2178,7 +2178,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-tropicalsuit\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-tropicalsuit\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2197,7 +2197,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-smartcasual\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-smartcasual\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2216,7 +2216,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-raver\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-raver\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2235,7 +2235,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") != Some(\"install-custom-luckyducky\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-custom\") == Some(\"install-custom-luckyducky\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2280,7 +2280,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-ruderuby\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-ruderuby\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-ruderuby\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-ruderuby\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2299,7 +2299,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-bangkok\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-bangkok\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-bangkok\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-bangkok\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2318,7 +2318,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sapienza\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sapienza\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sapienza\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sapienza\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2337,7 +2337,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-miami\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-miami\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-miami\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-miami\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2356,7 +2356,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-sanfortuna\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-sanfortuna\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-sanfortuna\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-sanfortuna\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2375,7 +2375,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersuave\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersuave\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersuave\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersuave\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2396,7 +2396,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-summersightseeing\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-summersightseeing\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-summersightseeing\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-summersightseeing\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2417,7 +2417,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-casualundercover\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-casualundercover\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-casualundercover\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-casualundercover\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2438,7 +2438,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-midnightblack\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-midnightblack\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-midnightblack\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-midnightblack\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2457,7 +2457,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-marrakesh\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-marrakesh\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-marrakesh\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-marrakesh\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2478,7 +2478,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-tropicalsuit\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-tropicalsuit\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-tropicalsuit\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-tropicalsuit\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2497,7 +2497,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-smartcasual\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-smartcasual\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-smartcasual\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-smartcasual\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2516,7 +2516,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-raver\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-raver\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-raver\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-raver\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
@@ -2535,7 +2535,7 @@
 							"conditions": {
 								"incompatibleConditions": [
 									{
-										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") != Some(\"install-babyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") != Some(\"install-black-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") != Some(\"install-emeraldgreen-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") != Some(\"install-heathergrey-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") != Some(\"install-navyblue-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") != Some(\"install-red-luckyducky\") && mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") != Some(\"install-rasta-luckyducky\")",
+										"condition": "mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-babyblue\") == Some(\"install-babyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-black\") == Some(\"install-black-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-emeraldgreen\") == Some(\"install-emeraldgreen-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-heathergrey\") == Some(\"install-heathergrey-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-navyblue\") == Some(\"install-navyblue-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-red\") == Some(\"install-red-luckyducky\") || mod_option(\"Jojje.AdidasTracksuit@2.1.0\", \"install-rasta\") == Some(\"install-rasta-luckyducky\")",
 										"explanation": "This suit replacement is already selected in another option."
 									}
 								]
