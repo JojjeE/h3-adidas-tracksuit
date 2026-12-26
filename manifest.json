@@ -1,5 +1,5 @@
 {
-	"$schema": "../../manifest-schema.json",
+	"$schema": "https://raw.githubusercontent.com/hitman-rs/simple-mod-framework/main/docs/.gitbook/assets/manifest-schema.json",
 	"id": "Jojje.AdidasTracksuit",
 	"name": "adidas Tracksuit",
 	"description": "Configurable adidas tracksuit. Comes in 7 colors. Install them for Peacock or replace a casual suit of your choice.",
