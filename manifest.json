@@ -4,8 +4,8 @@
 	"name": "adidas Tracksuit",
 	"description": "Configurable adidas tracksuit. Comes in 7 colors. Install them for Peacock or replace a casual suit of your choice.",
 	"authors": ["Jojje"],
-	"version": "3.0.0",
-	"frameworkVersion": "3.0.2",
+	"version": "3.0.1",
+	"frameworkVersion": "3.0.7",
 	"url": "https://github.com/JojjeE/h3-adidas-tracksuit",
 	"conditions": {
 		"supportedGames": ["h3"]
